@@ -1,4 +1,5 @@
 // objects - colecoes de propriedades agrupadas representadas com chave e valor, parecido com dicionarios em python
+// as chaves sao as propriedades do objeto, e podem ser funcoes tbm! que sao conhecidas como metodos
 
 var storeManager = {}
 storeManager.rangeTilesPerTurn = 4
@@ -23,3 +24,9 @@ house['rooms'] = 4
 house['color'] = 'pink'
 house['price'] = 1234
 console.log(house)
+
+var car = {}
+car.color = 'red'
+car.turnKey = function() {
+    console.log('engine running')
+}
